@@ -13,3 +13,7 @@
   - https://github.com/happypeter/patch-typist/commit/7d33fb5e92792fb9418433f15ea28e6f78aafb3a
   - 这个 patch 中，显示我修改了一行，实际情况其实不是这样的，我只是把原来的一行移动到了下面
 - 所以既然精确判断做不到，那就干脆不判断，直接删除一行，然后添加新行进来。语音中给出特别说明即可。
+
+### 处理 hunk 的思路
+
+https://github.com/happypeter/patch-typist/issues/10#issuecomment-360010429
