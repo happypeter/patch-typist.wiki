@@ -27,3 +27,4 @@ https://github.com/happypeter/patch-typist/issues/10#issuecomment-360010429
 
 - 由后台通过 socket.io 发送给 client
 - 一个 commit 中包含多个文件，一个文件中有多个 hunk ，到底哪个先播放，哪个后播放，应该在 markdown 文字稿中指明
+- sokect.io 的架构思路：https://github.com/happypeter/patch-typist/issues/19#issuecomment-360707422
