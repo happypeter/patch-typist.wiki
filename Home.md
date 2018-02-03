@@ -3,6 +3,8 @@
 - 打字显示高亮
 - 打字过程可以暂停
 
+- todo: https://github.com/happypeter/patch-typist/issues/5
+
 暂时的总体思路：
 
 一个代码文件就是一个字符串数组
