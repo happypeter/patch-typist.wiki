@@ -3,7 +3,9 @@
 - 打字显示高亮
 - 打字过程可以暂停
 
-- todo: https://github.com/happypeter/patch-typist/issues/5
+- todo: 
+  - https://github.com/happypeter/patch-typist/issues/5
+  - https://github.com/happypeter/patch-typist/issues/25
 
 暂时的总体思路：
 
